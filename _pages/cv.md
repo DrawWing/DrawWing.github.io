@@ -28,4 +28,8 @@ Email: rotofils@cyf-kr.edu.pl
 *	2004 - 2014, assistant professor, University of Agriculture in Krakow
 *	2002 - 2004, postdoc, University of Sheffield 
 *	1994 - 2002, teaching assistant, University of Agriculture in Krakow
+
+## Associations
+* [Polish Beekeeping Scientific Society] (https://pszczelarstwo.org/)
+* EurBee
   
